@@ -116,7 +116,4 @@ Sequence examples:
 
 ---
 
-If you want, I can also:
-- Add a short Deployment checklist for Render/Vercel, or
-- Expand the Auth section with cookie attributes and example code.
 
